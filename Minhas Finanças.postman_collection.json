@@ -1,0 +1,554 @@
+{
+	"info": {
+		"_postman_id": "586c83b1-7b52-4722-9c14-e4e7027e234d",
+		"name": "Minhas Finanças",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47964080",
+		"_collection_link": "https://andressa-vila-s-team-149081.postman.co/workspace/Team-Workspace~e101035e-b44a-40b8-860f-14028eda54ed/collection/47964080-586c83b1-7b52-4722-9c14-e4e7027e234d?action=share&source=collection_link&creator=47964080"
+	},
+	"item": [
+		{
+			"name": "Categorias",
+			"item": [
+				{
+					"name": "obter todas categorias",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"status code 200\", function(){\r",
+									"    pm.response.to.have.status(200);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {},
+								"requests": {}
+							}
+						}
+					],
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/Categorias",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"Categorias"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "obter todas categorias por ID",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"status code 200\", function(){\r",
+									"    pm.response.to.have.status(200);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {},
+								"requests": {}
+							}
+						}
+					],
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/Categorias/{019BF6A4-D03B-705E-A1EF-C58945D5733C}",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"Categorias",
+								"{019BF6A4-D03B-705E-A1EF-C58945D5733C}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "criar nova categoria",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"status code 201\", function(){\r",
+									"    pm.response.to.have.status(201);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {},
+								"requests": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "apikey"
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"descricao\": \"sdkaç\",\r\n  \"finalidade\": 0\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/Categorias",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"Categorias"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Pessoas",
+			"item": [
+				{
+					"name": "obter a lista de pessoas",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"status code 200\", function(){\r",
+									"    pm.response.to.have.status(200);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {},
+								"requests": {}
+							}
+						}
+					],
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "{{base_url}}/Pessoas",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"Pessoas"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "buscar uma pessoa por ID",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"status code 200\", function(){\r",
+									"    pm.response.to.have.status(200);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {},
+								"requests": {}
+							}
+						}
+					],
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "{{base_url}}/Pessoas/{019BF6A4-D08F-7BC1-8267-9CF3810268AA}",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"Pessoas",
+								"{019BF6A4-D08F-7BC1-8267-9CF3810268AA}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "cadastrar uma nova pessoa",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"status code 201\", function(){\r",
+									"    pm.response.to.have.status(201);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {},
+								"requests": {}
+							}
+						}
+					],
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"nome\": \"vovo\",\r\n  \"dataNascimento\": \"1936-04-18\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/Pessoas",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"Pessoas"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "editar um cadastro ja existente",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"status code 204\", function(){\r",
+									"    pm.response.to.have.status(204);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {},
+								"requests": {}
+							}
+						}
+					],
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"nome\": \"vovo\",\r\n  \"dataNascimento\": \"1936-04-18\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/Pessoas/{019BF727-A20B-79ED-995D-272C71A8A78E}",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"Pessoas",
+								"{019BF727-A20B-79ED-995D-272C71A8A78E}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "deletar um cadastro existente",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"status code 204\", function(){\r",
+									"    pm.response.to.have.status(204);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {},
+								"requests": {}
+							}
+						}
+					],
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "{{base_url}}/Pessoas/{019BF727-A20B-79ED-995D-272C71A8A78E}",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"Pessoas",
+								"{019BF727-A20B-79ED-995D-272C71A8A78E}"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Totais",
+			"item": [
+				{
+					"name": "obter totais por pessoas cadastradas",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"status code 200\", function(){\r",
+									"    pm.response.to.have.status(200);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {},
+								"requests": {}
+							}
+						}
+					],
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "apikey"
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "{{base_url}}/Totais/pessoas",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"Totais",
+								"pessoas"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "obter totais por categorias",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"status code 200\", function(){\r",
+									"    pm.response.to.have.status(200);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {},
+								"requests": {}
+							}
+						}
+					],
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "apikey"
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "{{base_url}}/Totais/categorias",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"Totais",
+								"categorias"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Transações",
+			"item": [
+				{
+					"name": "Listar todas as transações",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"status code 200\", function(){\r",
+									"    pm.response.to.have.status(200);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {},
+								"requests": {}
+							}
+						}
+					],
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "apikey"
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "{{base_url}}/Transacoes",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"Transacoes"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Buscar transações por ID",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"status code 200\", function(){\r",
+									"    pm.response.to.have.status(200);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {},
+								"requests": {}
+							}
+						}
+					],
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "apikey"
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "{{base_url}}/Transacoes/{019BF6A4-D0A4-77DF-8A21-665C948ABD4A}",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"Transacoes",
+								"{019BF6A4-D0A4-77DF-8A21-665C948ABD4A}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Criar uma nova transação",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"status code 201\", function(){\r",
+									"    pm.response.to.have.status(201);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {},
+								"requests": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "apikey"
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"descricao\": \"janta\",\r\n  \"valor\": 3213308,\r\n  \"tipo\": 0,\r\n  \"categoriaId\": \"019BF6A4-D03B-7811-9D64-D6FFEAA6643F\",\r\n  \"pessoaId\": \"019BF754-9658-7CB1-9846-D30BBFA11B2B\",\r\n  \"data\": \"2026-04-18T22:54:24.150Z\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/Transacoes",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"Transacoes"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
