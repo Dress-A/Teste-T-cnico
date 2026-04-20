@@ -1,0 +1,34 @@
+{
+    "happyPath": {
+        "description": "banana",
+        "amount": "999",
+        "date": "2026-04-19",
+        "personSelect": "João Silva",
+        "categorySelect": "Cripto"
+    },
+
+    "happyPath2": {
+        "description": "abacates",
+        "amount": "67",
+        "date": "2026-05-19",
+        "personSelect": "João Silva",
+        "categorySelect": "Cripto"
+    },
+
+    "expenseMinor": {
+        "description": "Bicicletas",
+        "amount": "23",
+        "date": "2026-04-19",
+        "personSelect": "aaa23",
+        "categorySelect": "Transporte"
+    },
+
+    "revenueMinor": {
+        "description": "bala",
+        "amount": "10",
+        "date": "2026-04-19",
+        "personSelect": "aaa23",
+        "categorySelect": "Alimentação"
+    }
+
+}

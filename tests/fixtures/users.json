@@ -1,0 +1,23 @@
+{
+    "register": {
+        "name": "ciclano pai",
+        "birthDate": "2016-08-05"
+    },
+
+    "registerInvalidDate": {
+        "name": "Bruno Rodrigues",
+        "birthDate": "3921-02-10"
+    },
+
+    "editExistingName": {
+        "originalName": "Andressa",
+        "birthDate": "1990-01-01",
+        "newName": "zeze"
+    },
+
+    "deletePerson": {
+        "name": "bola 2",
+        "birthDate": "1990-06-15"
+    }
+
+}

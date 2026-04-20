@@ -1,0 +1,17 @@
+{
+    "newCategory": {
+        "description": "Aspirador",
+        "purpose": "Despesa"
+    },
+
+    "newCategoryRevenue": {
+        "description": "Dolares",
+        "purpose": "Receita"
+    },
+
+    "newCategoryBoth": {
+        "description": "Baralho",
+        "purpose": "Ambas"
+    }
+
+}
